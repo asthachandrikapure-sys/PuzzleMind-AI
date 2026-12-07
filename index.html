@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathwise · Pathfinding Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar"><strong class="brand"><b class="mark">⇌</b> Pathwise</strong><span class="divider"></span><span>Algorithm workspace</span></div></header>
+<main>
+<section class="hero"><canvas id="terrain" aria-hidden="true"></canvas><div><span class="eyebrow">SEARCH ALGORITHMS</span><h1>Pathfinding Lab</h1><p>Build a grid and compare how three algorithms find their way.</p></div></section>
+<section class="workspace">
+<article class="board panel"><div class="heading"><h2>Problem grid</h2><span class="mono">24 × 12</span></div><p class="hint">Select a tool, then click a cell to edit the grid.</p><canvas id="grid" width="960" height="480" tabindex="0" aria-label="Problem grid. Use arrow keys to select a cell and Space to apply the selected tool."></canvas>
+<div class="legend"><span><i class="start"></i>Start</span><span><i class="goal"></i>Goal</span><span><i class="wall"></i>Wall</span><span><i class="visited"></i>Visited</span><span><i class="route"></i>Path</span></div></article>
+<aside class="panel settings"><h2>Grid controls</h2><label for="preset">Layout</label><select id="preset"><option>Winding passage</option><option>Open field</option><option>Random walls</option><option disabled>Custom grid</option></select>
+<label>Editing tool</label><div id="tools"></div>
+<button id="run" class="primary">▷ &nbsp; Run comparison</button><button id="reset">↺ &nbsp; Reset grid</button></aside></section>
+<section><div class="heading resultshead"><h2>Algorithm comparison</h2><span class="mono" id="status" role="status"></span></div><div id="results"></div></section>
+</main><script src="search.js"></script><script src="app.js"></script></body></html>
